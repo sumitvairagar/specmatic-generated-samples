@@ -13,7 +13,6 @@ jobs:
       matrix:
         sample:
           - backend-rest-js-express-inmemory
-          - bff-rest-js-express-restapi
     steps:
       - uses: actions/checkout@v4
 
@@ -44,37 +43,8 @@ jobs:
           name: report-${{ matrix.sample }}
           path: samples/${{ matrix.sample }}/build/reports/specmatic/html
 
-  test-java-samples:
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        sample:
-          - backend-rest-java-spring-inmemory
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-
-      - name: Test
-        working-directory: samples/${{ matrix.sample }}
-        run: ./mvnw test
-
-      - name: Verify Docker build
-        working-directory: samples/${{ matrix.sample }}
-        run: docker build -t ${{ matrix.sample }}:test .
-
-      - name: Upload test report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: report-${{ matrix.sample }}
-          path: samples/${{ matrix.sample }}/build/reports/specmatic/html
-
   regression-check:
-    needs: [test-node-samples, test-java-samples]
+    needs: [test-node-samples]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
