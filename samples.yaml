@@ -1,0 +1,30 @@
+samples:
+  - id: backend-rest-js-express-inmemory
+    path: samples/backend-rest-js-express-inmemory
+    application_type: backend
+    protocol: rest
+    language: javascript
+    framework: express
+    data_fetch: in-memory
+    test_command: "npm test"
+    install_command: "npm install"
+
+  - id: backend-rest-java-spring-inmemory
+    path: samples/backend-rest-java-spring-inmemory
+    application_type: backend
+    protocol: rest
+    language: java
+    framework: spring-boot
+    data_fetch: in-memory
+    test_command: "./mvnw test"
+    install_command: "./mvnw compile"
+
+  - id: bff-rest-js-express-restapi
+    path: samples/bff-rest-js-express-restapi
+    application_type: bff
+    protocol: rest
+    language: javascript
+    framework: express
+    data_fetch: rest-api
+    test_command: "npm test"
+    install_command: "npm install"
