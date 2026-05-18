@@ -1,0 +1,30 @@
+{
+  "id": "backend-rest-java-spring-inmemory",
+  "application_type": "backend",
+  "protocol": "rest",
+  "language": "java",
+  "framework": "spring-boot",
+  "data_layer": "in-memory",
+  "contract_version": "v3",
+  "port": 8080,
+  "test_command": "./mvnw test",
+  "install_command": "./mvnw compile",
+  "generated_files": [
+    "specmatic.yaml",
+    "pom.xml",
+    "src/main/java/com/example/store/Application.java",
+    "src/main/java/com/example/store/model/Product.java",
+    "src/main/java/com/example/store/model/Order.java",
+    "src/main/java/com/example/store/data/ProductStore.java",
+    "src/main/java/com/example/store/data/OrderStore.java",
+    "src/main/java/com/example/store/controller/ProductsController.java",
+    "src/main/java/com/example/store/controller/OrdersController.java",
+    "src/main/resources/application.properties",
+    "src/test/java/com/example/store/ContractTest.java",
+    ".gitignore",
+    ".dockerignore",
+    "Dockerfile",
+    ".github/workflows/ci.yml",
+    "README.md"
+  ]
+}

@@ -1,0 +1,5 @@
+target/
+.specmatic/
+.git/
+.idea/
+*.iml
