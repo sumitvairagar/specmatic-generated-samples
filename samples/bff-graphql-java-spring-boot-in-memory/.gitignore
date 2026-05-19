@@ -1,0 +1,9 @@
+.specmatic/
+target/
+build/
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+*.log

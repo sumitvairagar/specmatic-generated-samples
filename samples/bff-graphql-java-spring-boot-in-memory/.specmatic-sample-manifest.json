@@ -1,0 +1,42 @@
+{
+  "sample_id": "bff-graphql-java-spring-boot-in-memory",
+  "application_type": "bff",
+  "protocol": "graphql",
+  "contract_version": "v3",
+  "language": "java",
+  "framework": "spring-boot",
+  "data_layer": "in-memory",
+  "contract_repository": "https://github.com/specmatic/specmatic-order-contracts.git",
+  "system_under_test_contract": "io/specmatic/examples/store/graphql/products_bff.graphqls",
+  "notes": [
+    "GraphQL is configured as a Specmatic Enterprise protocol.",
+    "The central repository contains an unversioned GraphQL BFF schema and no separate GraphQL backend dependency contract.",
+    "The Specmatic JUnit GraphQL adapter is gated behind SPECMATIC_GRAPHQL_CONTRACT_TESTS=true because the local non-Enterprise adapter reported no GraphQL scenarios."
+  ],
+  "generated_files": [
+    "pom.xml",
+    "specmatic.yaml",
+    "src/main/resources/application.properties",
+    "src/main/resources/graphql/schema.graphqls",
+    "src/main/java/com/example/store/Application.java",
+    "src/main/java/com/example/store/config/GraphQlScalarConfig.java",
+    "src/main/java/com/example/store/model/NewProductInput.java",
+    "src/main/java/com/example/store/model/Offer.java",
+    "src/main/java/com/example/store/model/Product.java",
+    "src/main/java/com/example/store/model/ProductType.java",
+    "src/main/java/com/example/store/graphql/ProductGraphQlController.java",
+    "src/test/java/com/example/store/GraphQlControllerTest.java",
+    "src/test/java/com/example/store/ContractTest.java",
+    "graphql_examples/createProduct.yaml",
+    "graphql_examples/findAvailableProducts.yaml",
+    "graphql_examples/findOffersForDate.yaml",
+    ".gitignore",
+    ".dockerignore",
+    "Dockerfile",
+    ".github/workflows/ci.yml",
+    "README.md",
+    "mvnw",
+    "mvnw.cmd",
+    ".mvn/wrapper/maven-wrapper.properties"
+  ]
+}

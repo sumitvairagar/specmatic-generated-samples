@@ -49,6 +49,7 @@ jobs:
       matrix:
         sample:
           - backend-rest-java-spring-inmemory
+          - bff-graphql-java-spring-boot-in-memory
     steps:
       - uses: actions/checkout@v4
 

@@ -28,3 +28,13 @@ samples:
     data_fetch: rest-api
     test_command: "npm test"
     install_command: "npm install"
+
+  - id: bff-graphql-java-spring-boot-in-memory
+    path: samples/bff-graphql-java-spring-boot-in-memory
+    application_type: bff
+    protocol: graphql
+    language: java
+    framework: spring-boot
+    data_fetch: in-memory
+    test_command: "./mvnw test"
+    install_command: "./mvnw compile"

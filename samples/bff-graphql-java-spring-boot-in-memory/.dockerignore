@@ -1,0 +1,8 @@
+.git
+.github
+.specmatic
+target
+build
+.idea
+*.iml
+*.log

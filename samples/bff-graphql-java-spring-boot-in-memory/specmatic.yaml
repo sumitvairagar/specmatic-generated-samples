@@ -1,0 +1,19 @@
+version: 3
+systemUnderTest:
+  service:
+    definitions:
+      - definition:
+          source:
+            git:
+              url: https://github.com/specmatic/specmatic-order-contracts.git
+          specs:
+            - io/specmatic/examples/store/graphql/products_bff.graphqls
+    data:
+      examples:
+        - directories:
+            - ./graphql_examples
+    runOptions:
+      graphqlsdl:
+        type: test
+        host: localhost
+        port: 8080
